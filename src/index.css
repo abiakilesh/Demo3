@@ -1,0 +1,97 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: 'Inter', Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  padding: 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 3rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+  font-size: 1.18rem;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.signin {
+  font-size: 1.1rem;
+}
+
+.start-btn {
+  background: #d8ff41;
+  color: #222;
+  border: none;
+  border-radius: 4px;
+  padding: 0.7rem 1.5rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-left: 0.6rem;
+}
+
+.card-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+.card {
+  background: #161616;
+  color: #fff;
+  padding: 2.5rem 2rem 2rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 2px 18px rgba(0,0,0,0.16);
+  width: 320px;
+  height: 310px;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+  position: relative;
+  will-change: transform;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  box-shadow: 0 8px 32px rgba(216,255,65,0.09), 0 2px 18px rgba(0,0,0,0.18);
+}
+
+.icon {
+  color: #d8ff41;
+  font-size: 2.3rem;
+  margin-bottom: 1.2rem;
+  margin-top: 0.6rem;
+}
+
+h2 {
+  margin: 0 0 1rem 0;
+  font-size: 2rem;
+  font-weight: 650;
+}
+
+p {
+  font-size: 1.14rem;
+  line-height: 1.5;
+  margin: 0;
+}
